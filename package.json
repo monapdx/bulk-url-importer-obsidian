@@ -1,0 +1,16 @@
+{
+  "name": "bulk-web-clipper",
+  "version": "0.1.0",
+  "description": "Batch clip public webpages into Obsidian",
+  "main": "main.js",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --platform=browser --target=es2020 --format=cjs --external:obsidian --legal-comments=eof --outfile=main.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@mozilla/readability": "0.6.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

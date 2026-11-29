@@ -1,0 +1,9 @@
+{
+  "id": "bulk-web-clipper",
+  "name": "Bulk Web Clipper",
+  "version": "0.1.0",
+  "minAppVersion": "1.7.2",
+  "description": "Clip the readable content of multiple public URLs into Markdown notes.",
+  "author": "Ashly Lorenzana",
+  "isDesktopOnly": false
+}
