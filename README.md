@@ -15,6 +15,8 @@ The batch continues through failures. Failed URLs stay in the dialog for editing
 
 This version works best with public articles and documentation whose text is present in the HTML response. It has no access to your Chrome session. Pages that need JavaScript to load their content may yield an incomplete clip, and images still load from their original hosts.
 
-## Build from source
+## 𝐍𝐄𝐄𝐃 𝐂𝐔𝐒𝐓𝐎𝐌 𝐎𝐁𝐒𝐈𝐃𝐈𝐀𝐍 𝐖𝐎𝐑𝐊?
 
-Use Node.js 20 or later. Run `npm ci` and `npm run build` from the plugin folder to regenerate `main.js`.
+<img align="left" src="https://raw.githubusercontent.com/monapdx/Notelets/5081777813dcfbbbac4da35fe68cc6fab1f9f521/assets/obsidian-icon.svg" height="50">I offer freelance services for custom Obsidian **[plugins](https://community.obsidian.md/plugins/skeletal)**, **[themes](https://community.obsidian.md/themes/electrocution)**, **workflows**, and even complete **vault designs**. 
+
+<a href='https://ko-fi.com/O4O41XT7AO' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi4.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
